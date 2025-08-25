@@ -1,0 +1,16 @@
+### Run only once
+conda --version
+where conda
+C:\Users\chand\anaconda3\Scripts\conda.exe init powershell
+cd C:\Users\chand\OneDrive\Desktop\AgenticAI
+conda create -p ./venv python=3.10 -y
+
+
+### Run everytime we run the code
+conda activate ./venv
+
+
+python create_db.py
+
+streamlit run app.py
+
