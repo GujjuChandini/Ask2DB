@@ -1,75 +1,74 @@
-#Ask2DB
+# Ask2DB
 
-Ask2DB is an intelligent system that allows users to interact with databases using natural language queries. Instead of writing SQL manually, users can type their questions in plain English, and the system translates them into SQL queries, executes them, and returns results.
+Ask2DB is an **Agentic AI project** that allows users to interact with databases using **natural language queries**.  
+Instead of writing complex SQL queries, users can simply ask questions in plain English, and the system will automatically generate and execute the corresponding SQL query to fetch results.
 
-🚀 Features
+---
 
-Convert natural language queries into SQL
+## 🚀 Features
+- 🗣️ **Natural Language to SQL** – Convert user queries into SQL commands.
+- 📊 **Database Connectivity** – Connect to relational databases (e.g., MySQL, PostgreSQL, SQLite).
+- 🤖 **Agentic AI** – Uses LLMs (Large Language Models) to understand intent.
+- 🌐 **Streamlit UI** – Simple and interactive web interface.
+- 🔒 **Error Handling** – Detects invalid queries and provides explanations.
 
-Support for multiple databases (MySQL, PostgreSQL, SQLite, etc.)
+---
 
-Interactive interface for querying
+## 🛠️ Tech Stack
+- **Python 3.10+**
+- **LangChain / LLMs**
+- **Streamlit** (for UI)
+- **SQLAlchemy** (for database connectivity)
+- **OpenAI / HuggingFace Models**
 
-Agentic AI-based reasoning for complex queries
+---
 
-Lightweight and easy to integrate
-
-🛠️ Tech Stack
-
-Python (Backend)
-
-LangChain / LLMs (for query translation)
-
-Streamlit / Flask (Frontend - optional)
-
-SQLAlchemy (Database ORM)
-
-📂 Project Structure
+## 📂 Project Structure
 Ask2DB/
-│-- app.py              # Main application entry point
-│-- requirements.txt    # Python dependencies
-│-- README.md           # Project documentation
-│-- venv/               # Virtual environment (ignored in git)
-│-- modules/            # Core logic modules
+│── venv/ # Virtual environment (not pushed to GitHub)
+│── app.py # Main Streamlit app
+│── requirements.txt # Python dependencies
+│── README.md # Project documentation
+│── .gitignore # Ignored files (e.g., venv, cache)
 
-⚙️ Installation
 
-Clone the repository
 
+---
+
+## ⚙️ Installation & Setup
+
+1️⃣ Clone the repository:
+```bash
 git clone https://github.com/GujjuChandini/Ask2DB.git
 cd Ask2DB
-
-
-Create and activate a virtual environment
-
+2️⃣ Create and activate a virtual environment:
 python -m venv venv
 venv\Scripts\activate   # On Windows
-source venv/bin/activate  # On Linux/Mac
-
-
-Install dependencies
-
+source venv/bin/activate   # On Mac/Linux
+3️⃣ Install dependencies:
 pip install -r requirements.txt
+4️⃣ Run the Streamlit app:
+streamlit run app.py
+🎯 Usage
+Start the Streamlit app.
 
+Enter your natural language question (e.g., "Show me all employees who joined after 2022").
+The app will generate and run the SQL query automatically.
+Results will be displayed in a table.
 
-Run the application
+📝 Example Query
+Input:
+Show me the total sales in January
 
-python app.py
+Generated SQL:
+sql
+SELECT SUM(amount) FROM sales WHERE MONTH(date) = 1;
+Output:
+Total Sales = 25000
 
-💡 Example Queries
-
-"Show me all customers who registered in the last 7 days."
-
-"What is the average salary of employees in the Sales department?"
-
-"List the top 5 most sold products."
-
-📌 Roadmap
-
- Support more databases
-
- Add authentication & security
-
- Build a Streamlit/React frontend
-
- Enable voice-based querying
+🤝 Contributing
+Contributions are welcome!
+Fork the repo
+Create a new branch
+Make your changes
+Submit a Pull Request
